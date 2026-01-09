@@ -1,0 +1,155 @@
+.app-not-found {
+  text-align: center;
+  padding: 48px;
+}
+
+.app-not-found h1 {
+  color: #1a1f2e;
+  margin-bottom: 8px;
+}
+
+.app-not-found p {
+  color: #64748b;
+}
+
+/* Home Page Styles */
+.home-page {
+  max-width: 900px;
+}
+
+.home-header {
+  margin-bottom: 32px;
+}
+
+.home-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 32px;
+  font-weight: 600;
+  color: #1a1f2e;
+}
+
+.home-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 16px;
+}
+
+.home-stats {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.home-stat {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.home-stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.home-stat-label {
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.home-categories {
+  display: grid;
+  gap: 24px;
+}
+
+.home-category {
+  background: #fff;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.home-category h2 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1f2e;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.home-category ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.home-category li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 6px;
+}
+
+.home-category li span {
+  font-size: 20px;
+}
+
+.home-category li strong {
+  display: block;
+  color: #1a1f2e;
+  margin-bottom: 4px;
+}
+
+.home-category li p {
+  margin: 0;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* Shared app styles */
+.app-container {
+  max-width: 1200px;
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1f2e;
+}
+
+.app-description {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.app-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.placeholder-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 48px;
+  text-align: center;
+  color: #64748b;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
